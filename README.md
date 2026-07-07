@@ -1,4 +1,4 @@
-# SKILL LIBRARY — EXECUTION SPECS FOR INSTRUCTION-FOLLOWING MODELS
+# FABLE IT - SKILL LIBRARY 🖍️
 
 ## PURPOSE
 22 skill specs + 1 router. Each spec is a self-contained execution pipeline for a lower-capacity model. The model loads ONE spec at a time (progressive disclosure), executes the pipeline sequentially, and emits output matching the OUTPUT CONTRACT exactly.
